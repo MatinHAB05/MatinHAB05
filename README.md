@@ -79,6 +79,9 @@ Hey there! 👋 I'm **Matin**, a Backend Software Engineer and Computer Science 
   <img src="https://img.shields.io/badge/Clean_Architecture-0F1419?style=for-the-badge&logo=blueprint&logoColor=4FD1C5" alt="Clean Architecture"/>
   <img src="https://img.shields.io/badge/Domain--Driven_Design_(DDD)-0F1419?style=for-the-badge&logo=diagram-project&logoColor=4FD1C5" alt="DDD"/>
   <img src="https://img.shields.io/badge/RESTful_APIs-0F1419?style=for-the-badge&logo=fastapi&logoColor=4FD1C5" alt="RESTful APIs"/>
+  <img src="https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="gRPC & Protobuf"/>
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=fff"  alt="GraphQL APIs"/>
+  
 </p>
 
 ### 🧰 Libraries & Tools
