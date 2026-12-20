@@ -14,7 +14,7 @@
   <a href="https://www.linkedin.com/in/matin-hasanali-baki"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="https://github.com/MatinHAB05"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
   <a href="https://t.me/MatinHAB05"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>&nbsp;
-  <a href="mailto:matinhab05@email.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
+  <a href="mailto:matinhab05@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
   <a href="https://stackoverflow.com/users/23505499/matin-baki"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
 </p>
 
@@ -127,20 +127,6 @@ Hey there! 👋 I'm **Matin**, a Backend Software Engineer and Computer Science 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E6B66,100:0F1419&height=3&width=1000" width="100%"/>
 
-## 🔬 Featured Engineering Projects
-
-| Project                                                                                     | Highlights & Architecture                                                                                                                                                                                                                                                      | Tech Arsenal                                                                |
-| :------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------- |
-| 🍿 **[Cinema Booking System](https://github.com/MatinHAB05/cinema-booking-system)**         | • High-concurrency cinema reservation engine built on **Clean Architecture**.<br>• Eliminates double-bookings via **Redis distributed locking** & temporary seat holding.<br>• Async event pipelines with **RabbitMQ** (email alerts, tickets) & **MinIO (S3)**.               | `Go` `Gin` `PostgreSQL` `Redis` `RabbitMQ` `Elasticsearch` `MinIO` `Docker` |
-| ⚡ **[xv6-riscv TopFree](https://github.com/MatinHAB05/xv6-riscv-topfree)**                 | • Real-time interactive OS telemetry console dashboard inside **xv6 RISC-V kernel**.<br>• Injected **5 custom kernel syscalls** to stream live memory allocation & cache states.<br>• Instrumented round-robin scheduler & virtio disk driver for live CPU & I/O telemetry.    | `C` `RISC-V` `xv6 Kernel` `Systems Programming` `OS Internals`              |
-| 🤖 **[Two-Pi (2pi) Health Bot](https://github.com/MatinHAB05/2pi)**                         | • Privacy-focused health analytics bot designed with **Clean Architecture** & **DDD**.<br>• Strict multi-tenant security powered by **Casbin RBAC** & **Redis** session states.<br>• Centralized logging & structured event streaming via **ELK Stack** & **Elasticsearch 9**. | `Go` `DDD` `PostgreSQL` `Redis` `Elasticsearch 9` `Casbin` `ELK Stack`      |
-| 🏢 **[Apartment Manager Backend](https://github.com/farzaddm/apartment-manager-backend)**   | • Modular residential billing and dues engine with automated maintenance ticketing.<br>• Granular **RBAC** & **JWT** separating administration from tenant portals.<br>• High-frequency caching in **Redis** & optimized schemas with **GORM** & **Goose**.                    | `Go` `Gin` `GORM` `PostgreSQL` `Redis` `Goose` `Docker`                     |
-| 🔀 **[BMM — Messenger Middleware](https://github.com/MatinHAB05/BMM-Backend)**              | • Scalable gateway to normalize and dispatch asynchronous webhooks across platforms.<br>• **Token-bucket rate limiting** and distributed session caching in **Redis 7**.<br>• Automated CI via **GitHub Actions** and containerized multi-stage Docker builds.                 | `Go` `Gin` `PostgreSQL` `Redis 7` `Docker` `GitHub Actions`                 |
-| 🖥️ **[Restaurant Management App](https://github.com/MatinHAB05/Restaurant-Management-App)** | • Enterprise desktop system in **C# / .NET 8** adhering to **WPF MVVM** architecture.<br>• Multi-tier role authorization (Admin, Cashier, Kitchen, Waitstaff) & order workflows.<br>• Asynchronous multi-threaded data binding for zero-lag UI during peak ordering.           | `C#` `.NET 8` `WPF` `MVVM` `SQL`                                            |
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E6B66,100:0F1419&height=3&width=1000" width="100%"/>
 
 ## 📊 GitHub Analytics & Activity
 
